@@ -9,7 +9,9 @@ Installer Go 1.24 (ou plus), Docker et le SDK Flutter.
 [Télécharger Go 1.24+](https://go.dev/dl/).
 Installer puis vérifier l’installation avec `go version`.
 
-[Installer curl](https://curl.se/windows/)
+Installer le debugger : `go install github.com/go-delve/delve/cmd/dlv@latest`
+
+[Installer curl](https://curl.se/windows/) et l'ajouter dans `PATH`.
 
 ### Docker Desktop
 
