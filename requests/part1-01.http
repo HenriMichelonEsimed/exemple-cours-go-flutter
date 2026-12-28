@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:8080
+GET {{baseUrl}}
+
+###
+GET {{baseUrl}}/health/up
+
+###
+#GET {{baseUrl}}/ingredients/
+#GET {{baseUrl}}/ingredients/-1
+#GET {{baseUrl}}/ingredients/42
+GET {{baseUrl}}/ingredients/1
+
+###
+POST {{baseUrl}}/ingredients/
+Content-Type: application/json
+
+{
+    "name":"Moonflower",
+    "unit":"g",
+    "rarity":3
+}
+
+
+###
+#POST {{baseUrl}}/ingredients/
+#Content-Type: application/json
+#
+#{
+#
+   
