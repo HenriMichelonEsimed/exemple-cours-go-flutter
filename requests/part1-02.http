@@ -1,0 +1,33 @@
+@baseUrl = http://localhost:8080
+@ingredientId = 1
+
+### Lister les ingrédients
+GET {{baseUrl}}/ingredients
+
+### Créer un ingrédient
+POST {{baseUrl}}/ingredients
+Content-Type: application/json
+
+{
+    "name": "Moonveil Petals",
+    "description": "Dried silver petals gathered under a full moon.",
+    "unit": "g",
+    "rarity": 2
+}
+
+### Lire l’ingrédient créé
+GET {{baseUrl}}/ingredients/{{ingredientId}}
+
+### Modifier l’ingrédient créé
+PUT {{baseUrl}}/ingredients/{{ingredientId}}
+Content-Type: application/json
+
+{
+    "name": "Moonveil Petals",
+    "description": "Finely ground silver petals used in potions of night vision.",
+    "unit": "g",
+    "rarity": 3
+}
+
+### Supprimer l’ingrédient créé
+DELETE {{baseUrl}}/ingredients/{{ingredientId}}
